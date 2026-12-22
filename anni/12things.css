@@ -1,0 +1,106 @@
+
+body {
+    background-color: rgb(255, 218, 224);
+    font-family: Georgia, serif;
+}
+
+h1 {
+    color: #d6949b;
+    text-align: center;
+    letter-spacing: 1px;
+}
+
+.the-letter {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.background {
+    width: 340px;
+    height: 880px;
+    box-sizing: border-box;
+    background-color: #fff8ed;
+    box-shadow: 3px 5px 15px rgb(94, 67, 48);
+    padding: 15px;
+}
+
+
+.background h2 {
+    color: #c77f89;
+    text-align: center;
+    font-size: 17px;
+    font-weight: normal;
+    margin: 15px 5px;
+}
+
+
+p {
+    color: rgb(107, 69, 53);
+    text-align: center;
+    font-size: 15px;
+    line-height: 1.6;
+    padding: 0;
+    margin: 0;
+}
+
+
+.intro {
+    font-style: italic;
+    margin: 15px 5px 20px;
+}
+
+
+.reasons p {
+    text-align: left;
+    padding: 5px 8px;
+    margin-bottom: 5px;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+
+.ending {
+    font-style: italic;
+    margin-top: 20px;
+    padding: 0 5px;
+}
+
+
+.signature {
+    color: #c77f89;
+    font-size: 18px;
+    font-style: italic;
+    margin-top: 12px;
+}
+
+
+.next-button {
+    background-color: #d6949b;
+    color: #fff8ed;
+    border: none;
+    padding: 18px;
+    border-radius: 28px;
+    margin-top: 50px;
+    margin-bottom: 70px;
+    margin-left: 80px;
+    font-family: Georgia, serif;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+
+a {
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+
+img {
+    width: 125px;
+    margin-left: 10px;
+    margin-bottom: 4px;
+}

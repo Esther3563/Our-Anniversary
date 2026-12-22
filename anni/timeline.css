@@ -1,0 +1,169 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(255, 218, 224);
+    font-family: Georgia;
+    margin: 0;
+    color: #8f6262;
+}
+
+.timeline {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 45px 20px;
+}
+
+h1 {
+    color: #d6949b;
+    text-align: center;
+    letter-spacing: 1px;
+    font-size: 32px;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    color: #a8797d;
+    font-style: italic;
+    margin-bottom: 50px;
+}
+
+.timeline-container {
+    position: relative;
+    width: 100%;
+    max-width: 750px;
+    padding: 10px 0;
+}
+
+.timeline-line {
+    position: absolute;
+    left: 50%;
+    top: 0;
+    bottom: 0;
+    width: 4px;
+    background-color: #fff8ed;
+    transform: translateX(-50%);
+    box-shadow: 2px 3px 10px rgba(94, 67, 48, 0.15);
+}
+
+.event {
+    position: relative;
+    width: 50%;
+    padding: 15px 35px;
+    margin-bottom: 35px;
+}
+
+.event.left {
+    left: 0;
+    text-align: right;
+}
+
+.event.right {
+    left: 50%;
+    text-align: left;
+}
+
+.dot {
+    position: absolute;
+    top: 30px;
+    width: 17px;
+    height: 17px;
+    background-color: #d6949b;
+    border: 3px solid #fff8ed;
+    border-radius: 50%;
+    z-index: 2;
+}
+
+.left .dot {
+    right: -9px;
+}
+
+.right .dot {
+    left: -9px;
+}
+
+.event-card {
+    background-color: #fff8ed;
+    padding: 18px;
+    border-radius: 15px;
+    box-shadow: 2px 4px 12px rgba(94, 67, 48, 0.12);
+    transition: transform 0.3s ease;
+}
+
+.event-card:hover {
+    transform: translateY(-5px);
+}
+
+.event-card span {
+    color: #b46069;
+    font-size: 13px;
+    font-style: italic;
+}
+
+.event-card h2 {
+    color: #d6949b;
+    font-size: 18px;
+    margin: 10px 0;
+}
+
+.event-card p {
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 0;
+}
+
+.next-link {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: #fff8ed;
+    background-color: #d6949b;
+    padding: 12px 22px;
+    border-radius: 25px;
+    font-size: 18px;
+    margin-top: 30px;
+    transition: 0.3s;
+}
+
+.next-link:hover {
+    background-color: #b46069;
+    transform: translateY(-3px);
+}
+
+.next-link img {
+    width: 65px;
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+    .timeline-line {
+        left: 12px;
+    }
+
+    .event,
+    .event.right,
+    .event.left {
+        width: 100%;
+        left: 0;
+        padding-left: 40px;
+        padding-right: 0;
+        text-align: left;
+    }
+
+    .left .dot,
+    .right .dot {
+        left: 4px;
+        right: auto;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+}

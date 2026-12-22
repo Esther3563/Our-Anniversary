@@ -1,0 +1,116 @@
+body {
+    background-color:rgb(255, 218, 224);
+    font-family:Georgia;
+}
+
+h1{
+    color:#d6949b;
+    text-align:center;
+    letter-spacing: 1px;
+}
+
+h2{
+    color:#d6949b;
+    text-align:center;
+    letter-spacing: 1px;
+    margin-top:25px;
+}
+
+.welcome{
+    min-height:100vh;
+    display:Flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    padding-top:2px;
+}
+
+.envelope{
+    width:220px;
+    height: 140px;
+    background-color: #cd6872;
+    position: relative;
+    border-radius: 4px;
+}
+
+.envelope.open .letter{
+   transform: translateY(-110px);
+   transition: transform 0.8s ease;
+}
+
+.letter{
+    width: 170px;
+    height: 110px;
+    background-color: #fff8ed;
+    position: absolute;
+    left:25px;
+    bottom:15px;
+    z-index:1;
+    box-shadow: 2px 3px 11px black;
+    text-decoration: none;
+}
+
+.letter h2{
+    color:rgb(107, 69, 53);
+    text-align: center;
+    line-height:30px;
+    margin-top:12px;
+    font-size: 22px;
+}
+
+
+.flap{
+    width: 220px;
+    height: 75px;
+    position: absolute;
+    top:0;
+    left: 0;
+    background-color:#b34c56 ;
+    clip-path: polygon(0 0, 100% 0, 50% 100%);
+    z-index:3;
+}
+
+.envelope.open .flap{
+    transform: rotateX(180deg);
+    transform-origin: top;
+    transition: transform 0.6s ease;
+    backface-visibility: hidden;
+    
+}
+
+.envelope-front{
+    position: absolute;
+    bottom: 0;
+    width: 220px;
+    height: 120px;
+    background: #cd6872;
+    z-index:2;
+}
+
+.open-button{
+    background-color: #d6949b;
+    color: #fff8ed;
+    border: none;
+    padding: 18px;
+    border-radius:28px;
+    margin-top:50px;
+    font-family: Georgia;
+    font-size: 20px;
+    cursor: pointer;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+img{
+    width: 330px;
+    height: auto;
+    box-shadow: 2px 2px 6px;
+    margin-top:100px;
+    background-color: #cd6872;
+    border: 10px solid white;
+    margin-top:90px;
+    border-radius: 10px;
+    
+}
+
